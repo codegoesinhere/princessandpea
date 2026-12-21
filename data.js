@@ -6288,6 +6288,193 @@ window.IPEA_DATA = {
         "telecommunications": 507.43,
         "employee_travel": 2119.18
       }
-    }        
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "Lady Nancy Gorton",
+      "party": null,
+      "surname": "Gorton",
+      "firstName": "Nancy",
+      "roleType": "Surviving Spouse or De Facto Partner of Former Prime Minister",
+      "userId": "SP19-1",
+      "amounts": {
+        "total_expenditure": 95.31,
+        "telecommunications": 95.31
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "Mrs Tamie Fraser AO",
+      "party": null,
+      "surname": "Fraser",
+      "firstName": "Tamie",
+      "roleType": "Surviving Spouse or De Facto Partner of Former Prime Minister",
+      "userId": "SP22-1",
+      "amounts": {
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "Ms Blanche d’Apluget",
+      "party": null,
+      "surname": "d’Alpuget",
+      "firstName": "Blanche",
+      "roleType": "Surviving Spouse or De Facto Partner of Former Prime Minister",
+      "userId": "SP23-2",
+      "amounts": {
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Paul Keating",
+      "party": null,
+      "surname": "Keating",
+      "firstName": "Paul",
+      "roleType": "Former Prime Minister",
+      "userId": "PM24",
+      "amounts": {
+        "total_expenditure": 52654.06,
+        "other_car_costs": 3756.84,
+        "office_facilities": 47683.64,
+        "office_administration": 496.60,
+        "telecommunications": 654.12,
+        "employee_travel": 62.86
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon John Howard OM AC",
+      "party": null,
+      "surname": "Howard",
+      "firstName": "John",
+      "roleType": "Former Prime Minister",
+      "userId": "PM25",
+      "amounts": {
+        "total_expenditure": 95324.56,
+        "scheduled_commercial_transport": 1680.36,
+        "other_car_costs": 5861.97,
+        "office_facilities": 78775.37,
+        "office_administration": 4655.30,
+        "telecommunications": 335.90,
+        "employee_travel": 4015.66
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Kevin Rudd",
+      "party": null,
+      "surname": "Rudd",
+      "firstName": "Kevin",
+      "roleType": "Former Prime Minister",
+      "userId": "PM26",
+      "amounts": {
+        "total_expenditure": 72904.27,
+        "other_car_costs": 9248.27,
+        "office_facilities": 45123.34,
+        "office_administration": 17.03,
+        "family_travel": 570.92,
+        "employee_travel": 11177.83
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Julia Gillard AC",
+      "party": null,
+      "surname": "Gillard",
+      "firstName": "Julia",
+      "roleType": "Former Prime Minister",
+      "userId": "PM27",
+      "amounts": {
+        "total_expenditure": 35347.11,
+        "other_car_costs": 3200.45,
+        "office_facilities": 29657.77,
+        "office_administration": 24.33,
+        "telecommunications": 836.37,
+        "employee_travel": 1628.19
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Malcolm Turnbull AC",
+      "party": null,
+      "surname": "Turnbull",
+      "firstName": "Malcolm",
+      "roleType": "Former Prime Minister",
+      "userId": "PM29",
+      "amounts": {
+        "total_expenditure": 109871.52,
+        "scheduled_commercial_transport": 2057.54,
+        "other_car_costs": 6267.53,
+        "office_facilities": 98778.17,
+        "office_administration": 374.84,
+        "telecommunications": 335.9,
+        "family_travel": 2057.54
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Tony Abbott",
+      "party": null,
+      "surname": "Abbott",
+      "firstName": "Tony",
+      "roleType": "Former Prime Minister",
+      "userId": "PM28",
+      "amounts": {
+        "total_expenditure": 95676.53,
+        "scheduled_commercial_transport": 742.66,        
+        "other_car_costs": 5437.67,
+        "office_facilities": 80476.84,
+        "office_administration": 1000.13,
+        "telecommunications": 313.71,
+        "employee_travel": 7705.52
+      }
+    },
+    {
+      "reportId": "2026Q03",
+      "periodLabel": "Jul-Sep 2026",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-09-30",
+      "fullName": "The Hon Scott Morrison",
+      "party": null,
+      "surname": "Morrison",
+      "firstName": "Scott",
+      "roleType": "Former Prime Minister",
+      "userId": "PM30",
+      "amounts": {
+        "total_expenditure": 84019.73,
+        "scheduled_commercial_transport": 2053.29,
+        "other_car_costs": 5666.43,
+        "office_facilities": 73801.46,
+        "office_administration": 1894.98,
+        "telecommunications": 603.57
+      }
+    }             
   ]
 };
